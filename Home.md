@@ -12,7 +12,7 @@ In my implementation, firstly, in order to create a tree structure, I used netwo
 
 Later, before calling the DFS function, because the edges of the networkx balanced tree method is predictable, I created a 2D list called 'edges' that stores the edges information of the generated tree. Then, the 'weights' and 'totalSum' encrypted vectors become inputs to the DFS function. DFS starts from the node 0 and because it does not have parent, -1 is given as the parent index to the DFS method. 
 
-Inside the DFS method, fşrstly, another 'edge' list is created by simplfying the 'edges' list that stores the edge information of each node seperately. The 'edge' list contains the edge information of the nodes associated with the index number of the list. Because the operations that can be done on encrypted data is limited in EVA/CKKS, I created 2D supporting identity and rev_identity lists that is similar to identity matrices in order to perform arithmatic operations on 'weigths' and 'totalSum' inputs. For example, 
+Inside the DFS method, firstly, another 'edge' list is created by simplfying the 'edges' list that stores the edge information of each node seperately. The 'edge' list contains the edge information of the nodes associated with the index number of the list. Because the operations that can be done on encrypted data is limited in EVA/CKKS, I created 2D supporting identity and rev_identity lists that is similar to identity matrices in order to perform arithmatic operations on 'weigths' and 'totalSum' inputs. For example, 
 
 identity[0] = [1, 0, 0, 0, 0, 0, 0],
 identity[1] = [0, 1, 0, 0, 0, 0, 0],
